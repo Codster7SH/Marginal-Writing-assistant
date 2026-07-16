@@ -1,4 +1,4 @@
-# Marginal — an academic writing assistant
+# Marginal — an academic writing assistant : https://codster7sh.github.io/Marginal-Writing-assistant/
 
 A small Grammarly-style editor purpose-built for academic writing. Grammar and
 spelling checks run for free via [LanguageTool](https://languagetool.org/);
