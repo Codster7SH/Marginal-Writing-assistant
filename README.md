@@ -1,4 +1,4 @@
-# Marginal — an academic writing assistant : https://codster7sh.github.io/Marginal-Writing-assistant/
+# [Marginal — an academic writing assistant by Sp24](https://codster7sh.github.io/Marginal-Writing-assistant)
 
 A small Grammarly-style editor purpose-built for academic writing. Grammar and
 spelling checks run for free via [LanguageTool](https://languagetool.org/);
@@ -24,7 +24,8 @@ npm run dev
 ```
 
 Open the printed local URL. Click **Settings** in the header and paste a
-Claude API key (get one at [console.anthropic.com](https://console.anthropic.com))
+Claude API key will be needed if you want to connect it with that and make more dynamic
+(get one at [console.anthropic.com](https://console.anthropic.com))
 to enable tone checking. The key is stored only in your browser's
 `localStorage` — it's never sent anywhere except directly to Anthropic's API.
 
