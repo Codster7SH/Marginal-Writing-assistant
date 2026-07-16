@@ -1,0 +1,82 @@
+.editor-shell {
+  height: 100%;
+  background: var(--paper);
+}
+
+.editor-stack {
+  position: relative;
+  height: 100%;
+}
+
+/* These two rules MUST stay in sync — any mismatch and the highlights
+   drift away from the real text underneath. */
+.editor-backdrop,
+.editor-textarea {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: 48px clamp(24px, 6vw, 96px);
+  font-family: var(--font-display);
+  font-size: 19px;
+  line-height: 1.75;
+  letter-spacing: 0.001em;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow: auto;
+  border: none;
+}
+
+.editor-backdrop {
+  color: var(--ink);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.editor-textarea {
+  z-index: 2;
+  background: transparent;
+  color: transparent;
+  caret-color: var(--ink);
+  resize: none;
+  outline: none;
+}
+
+.editor-textarea::placeholder {
+  color: var(--ink-faint);
+}
+
+.hl {
+  border-radius: 2px;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.hl-grammar {
+  background-image: linear-gradient(var(--gold) 0 0);
+  background-repeat: repeat-x;
+  background-size: 100% 2px;
+  background-position: 0 100%;
+  text-decoration: none;
+}
+
+.hl-tone {
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--oxblood) 0,
+    var(--oxblood) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+  background-repeat: repeat-x;
+  background-size: 100% 2px;
+  background-position: 0 100%;
+}
+
+.hl-active {
+  background-color: var(--gold-soft);
+}
+
+.hl-tone.hl-active {
+  background-color: var(--oxblood-soft);
+}

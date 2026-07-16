@@ -1,0 +1,61 @@
+:root {
+  /* Color — aged paper + ink + two annotation pens (gold for grammar, oxblood for tone) */
+  --paper: #faf8f3;
+  --paper-shade: #f1ede2;
+  --paper-line: #e3ddcc;
+  --ink: #1c2541;
+  --ink-soft: #5a5f72;
+  --ink-faint: #8b8d9a;
+  --gold: #a8792e;
+  --gold-soft: #f2e6cf;
+  --oxblood: #7a2e2e;
+  --oxblood-soft: #f3e2df;
+  --sage: #3f6b57;
+  --sage-soft: #e2ede7;
+  --focus-ring: #2d5a5a;
+
+  /* Type */
+  --font-display: 'Source Serif 4', Georgia, serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--gold-soft);
+}
+
+button {
+  font-family: var(--font-ui);
+}
+
+button:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

@@ -1,0 +1,134 @@
+.panel {
+  height: 100%;
+  overflow-y: auto;
+  background: var(--paper-shade);
+  border-left: 1px solid var(--paper-line);
+  padding: 32px 24px 64px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.panel-header h2 {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.panel-count {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+}
+
+.panel-status,
+.panel-empty {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.panel-error {
+  color: var(--oxblood);
+}
+
+.panel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.note {
+  position: relative;
+  background: var(--paper);
+  border: 1px solid var(--paper-line);
+  border-left: 3px solid var(--gold);
+  border-radius: 3px;
+  padding: 12px 14px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.note-tone {
+  border-left-color: var(--oxblood);
+}
+
+.note-active {
+  transform: translateX(-2px);
+  box-shadow: 2px 2px 0 var(--paper-line);
+}
+
+.note-tag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.note-tone .note-tag {
+  color: var(--oxblood);
+}
+
+.note-title {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 13.5px;
+  margin: 4px 0 2px;
+  color: var(--ink);
+}
+
+.note-body {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  margin: 0 0 6px;
+}
+
+.note-suggestion {
+  font-size: 12.5px;
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.note-btn {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 3px;
+  border: 1px solid var(--paper-line);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.note-accept {
+  background: var(--sage-soft);
+  border-color: var(--sage);
+  color: var(--sage);
+}
+
+.note-accept:hover {
+  background: var(--sage);
+  color: var(--paper);
+}
+
+.note-dismiss:hover {
+  background: var(--paper-line);
+}
