@@ -1,5 +1,8 @@
 # [Marginal — an academic writing assistant by Sp24](https://codster7sh.github.io/Marginal-Writing-assistant)
 
+Please note: The project is under development, with the major updates scheduled 
+to be pushed in January 2027. 
+
 A small Grammarly-style editor purpose-built for academic writing. Grammar and
 spelling checks run for free via [LanguageTool](https://languagetool.org/);
 academic tone and word-choice notes come from the Claude API using your own
